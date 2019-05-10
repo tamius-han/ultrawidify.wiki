@@ -1,0 +1,1 @@
+As of version 4.0.0, it's possible to set custom keyboard shortcuts and 

@@ -19,7 +19,7 @@ First, you select an action from the list. Once you select an action, you will g
 
 Click 'save' to save what the chosen action will do. It's possible for action to do more than one thing at a time — just click the orange `+` again and repeat the procedure.
 
-[Imgur](https://i.imgur.com/w4s1bF7.png)
+![Imgur](https://i.imgur.com/w4s1bF7.png)
 
 Once you're done, click 'save' to add your custom action. 
 

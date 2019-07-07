@@ -18,7 +18,7 @@ That browser is going away soon anyway and I'm not paying €15 for the privileg
 
 **Helpful links:**
 [_Installing Chromium-based Edge_](https://support.microsoft.com/en-us/help/4501095/download-microsoft-edge-based-on-chromium)  
-[_How to install Chrome extensions in Chromium Edge_])https://pureinfotech.com/install-chrome-extension-chromium-edge/)  
+[_How to install Chrome extensions in Chromium Edge_](https://pureinfotech.com/install-chrome-extension-chromium-edge/)  
 [_Enabling support for HD/4K Netflix streams in Chromium Edge_](https://www.ghacks.net/2019/04/03/chromium-based-microsoft-edge-to-support-hd-and-4k-streams-netflix/)
 
 # Supported sites

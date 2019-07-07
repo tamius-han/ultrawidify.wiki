@@ -17,8 +17,8 @@ However, you should be able to use it in any Chromium-based browser that allows 
 That browser is going away soon anyway and I'm not paying €15 for the privilege of publishing my extension for a browser that's completely broken anyway. If you gotta use Edge for 4K netflix, use Chromium-based version of Edge instead and install Ultrawidify from the Chrome store.
 
 **Helpful links:**
-[_Installing Chromium-based Edge_](https://support.microsoft.com/en-us/help/4501095/download-microsoft-edge-based-on-chromium)
-[_How to install Chrome extensions in Chromium Edge_]https://pureinfotech.com/install-chrome-extension-chromium-edge/
+[_Installing Chromium-based Edge_](https://support.microsoft.com/en-us/help/4501095/download-microsoft-edge-based-on-chromium)  
+[_How to install Chrome extensions in Chromium Edge_])https://pureinfotech.com/install-chrome-extension-chromium-edge/)  
 [_Enabling support for HD/4K Netflix streams in Chromium Edge_](https://www.ghacks.net/2019/04/03/chromium-based-microsoft-edge-to-support-hd-and-4k-streams-netflix/)
 
 # Supported sites

@@ -1,4 +1,4 @@
-This is a quick rundown of all permissions this extension requires:
+This is a quick rundown of all permissions required for this extension. Permissions below are named the way Firefox names them. Names of the permissions may be different in other browsers.
 
 # Necessary permissions
 

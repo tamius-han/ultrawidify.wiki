@@ -65,3 +65,15 @@ By default, extension will _not_ run on the following sites:
 
 * Gfycat
 * Imgur
+
+# Submitting bug reports
+
+* [Open an issue](https://github.com/xternal7/ultrawidify/issues)
+* Extension popup provides two additional ways to contact me
+* While it's fine to mention your issues in your store review, AMO/Chrome Web Store/et. al. are ***not*** places for bug reports. If you're actually interested in seeing a fix, consider contacting me as well. 
+
+# Out of date information
+
+In true programmer spirit, this wiki (and documentation in general) is a bit neglected and may not reflect the current status of the extension. 
+
+If you spot inaccuracies or outdated information, please consider opening an issue (or just mail me. Contact info is in extension popup).

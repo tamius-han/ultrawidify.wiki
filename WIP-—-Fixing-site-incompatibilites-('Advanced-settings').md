@@ -23,7 +23,7 @@ This is why ultrawidify allows you to tell it the name (`id` or `class` for thos
 
 # How to manually define video and player elements
 
-0. Ensure a video is playing.
+0. Ensure a video is playing.  
 1. Open browser console (right click -> inspect element) (alternatively: press F12). A window similar to the one on the screenshot below should open:
 ![Congrats, you're a l33t haxor now](https://i.imgur.com/cqFgAw5.png)
 2. If you click in the bottom half of the window, you'll can type or paste things into it. Type/copy-paste this: `document.getElementsByTagName('video')` and press 'enter'
@@ -42,15 +42,15 @@ This is why ultrawidify allows you to tell it the name (`id` or `class` for thos
 7. Look for `id="<something>"` and `class="<something>" (underlined with yellow and red):
  ![](https://i.imgur.com/7cBn8Xa.png)
 
-8. Open the extension popup, click 'Advanced settings' tab. Uncheck both _'detect automatically'_ and _'Specify player node parent index instead'_ checkboxes. 
- If you can see `id` in the element you want, just copy the `id` in the _query selectors_ textbox and put a # in front of it — for example, if the player element looks like `<div id="movie_player" class="foo bar baz">`, you put `#movie_player` (with the # in front of it, without quotes) in the text box.
- If the element doesn't have an `id`, try finding a parent that does have it:
- ![](https://imgur.com/g3BRlhm.png)
- We're in luck, because the first parent has an `id` (`<div id="container" class="style-scope ytd-player">`). Then, you look at the classes on the player element. Using classes is less than ideal, as they're not as reliable as an id. Some classes might sometimes vanish, some also appear elsewhere.
- For example, on the example screenshot above, `paused-mode` and 'ytp-hide-info-bar' sound like something that'll vanish the moment we press 'play', so we will not be using that (similar thing applies to 'ytp-large-width-mode'). There's also some other classes that don't sound terribly relevant ('ad-created', 'ytp-transparent'). 'html5-video-player', on the other hand, sounds like something we can reliably expect to be there always and never change. 
- (If you lack the hunch to tell which class to take, you can experiment a little)
- Now that we found the `class` ('html5-video-player') of the player element and an `id` ('container') of its parent, we can join them like this:
- `#container.html5-video-player`
+8. Open the extension popup, click 'Advanced settings' tab. Uncheck both _'detect automatically'_ and _'Specify player node parent index instead'_ checkboxes.   
+ If you can see `id` in the element you want, just copy the `id` in the _query selectors_ textbox and put a # in front of it — for example, if the player element looks like `<div id="movie_player" class="foo bar baz">`, you put `#movie_player` (with the # in front of it, without quotes) in the text box.  
+ If the element doesn't have an `id`, try finding a parent that does have it:  
+ ![](https://imgur.com/g3BRlhm.png)  
+ We're in luck, because the first parent has an `id` (`<div id="container" class="style-scope ytd-player">`). Then, you look at the classes on the player element. Using classes is less than ideal, as they're not as reliable as an id. Some classes might sometimes vanish, some also appear elsewhere.  
+ For example, on the example screenshot above, `paused-mode` and 'ytp-hide-info-bar' sound like something that'll vanish the moment we press 'play', so we will not be using that (similar thing applies to 'ytp-large-width-mode'). There's also some other classes that don't sound terribly relevant ('ad-created', 'ytp-transparent'). 'html5-video-player', on the other hand, sounds like something we can reliably expect to be there always and never change.   
+ (If you lack the hunch to tell which class to take, you can experiment a little)  
+ Now that we found the `class` ('html5-video-player') of the player element and an `id` ('container') of its parent, we can join them like this:  
+ `#container.html5-video-player`  
  The `#container` part tells us to look for element with `id="container"`. `.html5-video-player` tells us to look for element that has `html5-video-player` in it's `class=""` thing.
 
  

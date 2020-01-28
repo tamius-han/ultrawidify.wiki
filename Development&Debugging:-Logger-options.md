@@ -22,6 +22,7 @@ The logger is passed to all other classes (that need it) via constructor in some
 ```js
 {
   allowLogging: true,   // whether logging can be enabled or not.
+  timeout: 3,           // stop logging after this many seconds after logger init
   fileOptions: {        // Options for writing log to file 
     enabled: true,      // 'false' if logging to file is disabled.
                         // 'true' + allowLogging=true enables logging to file

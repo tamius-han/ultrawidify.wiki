@@ -38,4 +38,5 @@ When you click `Export log` or `Export & finish` button, you will (depending on 
 
 After you've saved the file, open it with Explorer/your file manager of choice and drag it in your comment:
 
-![image](https://user-images.githubusercontent.com/12505802/73981045-b5c47e00-4931-11ea-9ad4-3189e9f9baa8.png)
+![image](https://user-images.githubusercontent.com/12505802/73981301-43a06900-4932-11ea-97e7-cae2530c1cf6.png)
+

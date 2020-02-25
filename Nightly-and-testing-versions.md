@@ -13,7 +13,7 @@ Currently, nightly and testing versions aren't packaged (meaning, no .xpi or .cr
 1. **Disable AMO/Chrome Web Store version of Ultrawidify while a nightly/testing version of the extension is installed**
 2. Download nightly/testing version from [here](https://stuff.lionsarch.tamius.net/ultrawidify/). Extract the contents of the `.zip` file somewhere.
 
-3. Installing.
+3. Install the nightly/testing version
 
 **For Firefox:**
 

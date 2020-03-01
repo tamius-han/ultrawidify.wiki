@@ -4,7 +4,7 @@ While AMO and Chrome Web Store host the latest stable version, Ultrawidify has t
 
 **Testing** versions of Ultrawidify are the versions that get built for testing purposes. As such, testing versions should always work at least to some extent. However, depending on the purpose of a specific build, testing versions may have performance issues or have logging enabled. If you were told to download a "testing" version, you should have been told of any such issues beforehand. If you're downloading a testing version because the developer told you to and haven't been told of any performance issues, you can assume that there aren't any.
 
-It is ***not*** recommended to use these versions instead of AMO/Chrome Web Store versions, as they get little to no support. If you were told to use a _nightly_ or _testing_ version because Chrome Web Store review is taking nearly a month and you need the fix yesterday, consider checking whether the store version has received an update.
+It is ***not*** recommended to use these versions instead of AMO/Chrome Web Store versions, as they get little to no support. If you were told to use a _nightly_ or _testing_ version because Chrome Web Store review is taking nearly a month and you need the fix yesterday, consider checking whether the store version has received an update every once in a while.
 
 # Installing nightly or testing version
 

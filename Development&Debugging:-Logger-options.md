@@ -67,33 +67,33 @@ The logger is passed to all other classes (that need it) via constructor in some
 
 # Logger options, but it's copypasta time
 
-```
+```js
 {
   allowLogging: true,
   timeout: 3,
   consoleOptions: {
     enabled: true,
-    'debug': true,
-    'init': true,
-    'settings': true,
-    'keyboard': true,
-    'mousemove': true,
-    'actionHandler': true,
-    'comms': true,
-    'playerDetect': true,
-    'resizer': true,
-    'scaler': true,
-    'stretcher': true,
-    'zoom': true,
-    'videoRescan': true,
-    'playerRescan': true,
-    'arDetect': true,
-    'arDetect_verbose': true,
+    "debug": true,
+    "init": true,
+    "settings": true,
+    "keyboard": true,
+    "mousemove": true,
+    "actionHandler": true,
+    "comms": true,
+    "playerDetect": true,
+    "resizer": true,
+    "scaler": true,
+    "stretcher": true,
+    "zoom": true,
+    "videoRescan": true,
+    "playerRescan": true,
+    "arDetect": true,
+    "arDetect_verbose": true,
   },
   allowBlacklistedOrigins: {
-    'periodicPlayerCheck': true,
-    'periodicVideoStyleChangeCheck': true,
-    'handleMouseMove': true,
+    "periodicPlayerCheck": true,
+    "periodicVideoStyleChangeCheck": true,
+    "handleMouseMove": true,
   }
 }
 ```

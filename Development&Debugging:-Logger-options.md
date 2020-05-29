@@ -69,10 +69,10 @@ The logger is passed to all other classes (that need it) via constructor in some
 
 ```js
 {
-  allowLogging: true,
-  timeout: 3,
-  consoleOptions: {
-    enabled: true,
+  "allowLogging": true,
+  "timeout": 3,
+    "consoleOptions": {
+    "enabled": true,
     "debug": true,
     "init": true,
     "settings": true,
@@ -88,12 +88,12 @@ The logger is passed to all other classes (that need it) via constructor in some
     "videoRescan": true,
     "playerRescan": true,
     "arDetect": true,
-    "arDetect_verbose": true,
+    "arDetect_verbose": true
   },
-  allowBlacklistedOrigins: {
+  "allowBlacklistedOrigins": {
     "periodicPlayerCheck": true,
     "periodicVideoStyleChangeCheck": true,
-    "handleMouseMove": true,
+    "handleMouseMove": true
   }
 }
 ```

@@ -1,5 +1,7 @@
 # TL;DR
 
+1. In 'advanced settings' in the popup, uncheck `automatically detect`, check `Specify player node parent index instead`, play with the number in the `Player node parent index:` input box.
+
 For people who want to contribute and know HTML/CSS:
 
 1. Find id/class of the player `<div>`
@@ -17,11 +19,30 @@ In order to properly fit the video, the extension needs to know (the dimensions 
 
 ![We're finding these to squares](https://i.imgur.com/fNRQoX8.png)
 
-Finding the element that contains the video is fairly easy. However, finding the player element is harder. Player obviously needs to one of the elements that "surround" the video — but which? Sometimes, the first element surrounding the video actually has a width or height of zero pixels, which is obviously a nonsense, so we can't rely on that. Instead, we have to guess which element is the player element according to its size. This is better, but not completely straight-forward because different sites have different quirks. Trying to automatically detect the player element doesn't always cut it — and if it picks the wrong player, the video will not crop or align properly.
+Finding the element that contains the video is fairly easy. However, finding the player element is harder because we need to make some assumptions to make that. I'll skip the unnecessary details, but needless to say: since every site is coded in a different manner and has different quirks, the extension may fail to pick the correct player element on certain sites. If that happens, cropping will not work.
 
-This is why ultrawidify allows you to tell it the name (`id` or `class` for those familiar with basic HTML and CSS) of the player element. If you find Ultrawidify not working on your video streaming platform of your choice, you may want to do so. 
+# The quick & dirty way
 
-# How to manually define video and player elements
+1. Go to the whatever site you're having trouble with and ensure a video is playing
+2. Open the extension popup
+3. Go to 'advanced settings'
+3. Under 'player detection settings', untick 'automatically detect' and tick 'Specify player node parent index instead' checkbox.
+4. Enter '1' in the 'Player node parent index', close the popup and refresh the page.
+
+ ![image](https://user-images.githubusercontent.com/12505802/87853553-5e2c3480-c90b-11ea-8aa0-aa78efb1dc9f.png)
+
+5. If cropping works, congrats. If it doesn't, increase the value in 'Player node parent index' by 1, close the popup and refresh the page again.
+6. Repeat step #5 until cropping works properly. If you've repeated step #5 for more than 10 times without success, you're either A) expecting autodetection to kick in on a site that utilizes DRM protection (probably because you didn't pay any attention to extension description, or at least the part that says autodetection doesn't work on sites that utilize DRM protection schemes) or B) the site is written in a way that doesn't allow extension to work.
+
+ In case of A), use extension popup or keyboard shortcuts to set aspect ratio.
+
+ In case of B), you might need to do things the proper way AND provide additional CSS
+
+
+# The proper way
+
+
+Ultrawidify allows you to tell it the name (`id` or `class` for those familiar with basic HTML and CSS) of the player element. If you find Ultrawidify not working on your video streaming platform of your choice, you may want to do so. 
 
 0. Ensure a video is playing.  
 1. Open browser console (right click -> inspect element) (alternatively: press F12). A window similar to the one on the screenshot below should open:
@@ -33,21 +54,11 @@ This is why ultrawidify allows you to tell it the name (`id` or `class` for thos
 4. Start moving your mouse over lines above the selected one (and with lesser indentation). When you do so, browser will highlight part of your screen. When you see that the highlighted area covers the entire player (including the controls) and nothing else. That's the ***player element***.
  ![](https://i.imgur.com/ploQCsI.png)
 
-6. Once you find the player element, you can define player element by specifying the number of parent elements. This is easy, because you just count the number of indents between `<video>` and the player element, check the _'Specify player node parent index instead'_ checkbox and insert the number of indents in the box below it:
-
- ![How to count offsets.](https://imgur.com/VJRsFnZ.png) 
-
- Note: you are counting indents, not number of things between video and player element. To further clarify the difference: (white is how it's supposed to be counted. Red is wrong):
-
- ![](https://imgur.com/bCBuLhQ.png)
-
- This should be quick and easy and should work most of the time. **If it works, you're done.** If it doesn't, there's another, more specific way:
-
-7. Look for `id="<something>"` and `class="<something>" (underlined with yellow and red):
+5. Look for `id="<something>"` and `class="<something>" (underlined with yellow and red):
 
  ![](https://i.imgur.com/7cBn8Xa.png)
 
-8. Open the extension popup, click 'Advanced settings' tab. Uncheck both _'detect automatically'_ and _'Specify player node parent index instead'_ checkboxes.   
+6. Open the extension popup, click 'Advanced settings' tab. Uncheck both _'detect automatically'_ and _'Specify player node parent index instead'_ checkboxes.   
 
  If you can see `id` in the element you want, just copy the `id` in the _query selectors_ textbox and put a # in front of it — for example, if the player element looks like `<div id="movie_player" class="foo bar baz">`, you put `#movie_player` (with the # in front of it, without quotes) in the text box.  
 

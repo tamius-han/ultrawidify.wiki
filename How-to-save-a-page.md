@@ -6,8 +6,8 @@ Due to various reasons (geo-blocking, requiring paid subscriptions, there being 
 
 1. Install _Save Page WE_ extension. [Firefox](https://addons.mozilla.org/en-US/firefox/addon/save-page-we/), [Chrome](https://chrome.google.com/webstore/detail/save-page-we/dhhpefjklgkmgeafimnjhojgjamoafof).
 2. Visit the site you're having problems with. Pick a video (any video) and let it play for 30 seconds or so.
-3. Using _Save Page WE_ extension, save the page. (Click extension icon -> save selected tabs -> standard items) ![image](https://user-images.githubusercontent.com/12505802/106777904-b4fa2100-6645-11eb-8855-c702eeef4126.png)
-
+3. Using _Save Page WE_ extension, save the page. (Click extension icon -> save selected tabs -> standard items)
+ ![image](https://user-images.githubusercontent.com/12505802/106777904-b4fa2100-6645-11eb-8855-c702eeef4126.png) 
 NOTE: This produces the exact snapshot of the page at the time you clicked save. Clicking any button in the html file created by _Save Page WE_ will generally do nothing, and DRM-protected sites may be all black as well. This, however, is not a problem for me.
 4. Open the HTML with Notepad and search for any personal data (name, surname, email). Feel free to redact those.
 5. Zip the file. Right-click on the saved .html file and select 'send to → compressed (zipped) folder':
